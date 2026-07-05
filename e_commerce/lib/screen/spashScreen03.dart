@@ -23,7 +23,6 @@ class _SplashScreen03State extends State<SplashScreen03> {
         );
       },
     );
-    // TODO: implement initState
     super.initState();
   }
 
@@ -127,10 +126,14 @@ class _SplashScreen03State extends State<SplashScreen03> {
                  ),
                     
         
-              Text(
-                  "Next",
-                  style: TextStyle(fontSize: 24, fontWeight: FontWeight.bold,color: Colors.red),
-                ),
+              GestureDetector(onTap: () {
+                
+              },
+                child: Text(
+                    "Next",
+                    style: TextStyle(fontSize: 24, fontWeight: FontWeight.bold,color: Colors.red),
+                  ),
+              ),
               ],
             ),
           ),

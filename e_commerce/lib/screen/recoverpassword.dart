@@ -30,16 +30,21 @@ class RecoverPassword extends StatelessWidget {
               ),
             ),
             SizedBox(height: 30),
-            Row(
-              mainAxisAlignment: MainAxisAlignment.start,
-              children: [
-                Text("*", style: TextStyle(color: Colors.red)),
-                Text(
-                  " We will send you a message to set or reset your new password ",
-                  style: TextStyle(color: Colors.grey[700],),
-                ),
-              
-              ],
+            RichText(
+              textScaler: TextScaler.linear(textScaleFactor),
+              text: TextSpan(
+                children: [
+                  TextSpan(
+                    text: "* ",
+                    style: TextStyle(color: Colors.red, fontSize: 14),
+                  ),
+                  TextSpan(
+                    text:
+                        "We will send you a message to set or reset your new password",
+                    style: TextStyle(color: Colors.grey[700], fontSize: 14),
+                  ),
+                ],
+              ),
             ),
             SizedBox(height: 35),
             Container(
@@ -61,7 +66,6 @@ class RecoverPassword extends StatelessWidget {
               ),
             ),
             SizedBox(height: 70),
-         
           ],
         ),
       ),
